@@ -1,6 +1,6 @@
 {
- "version": "2.4.5",
- "samsung": "2.4.5",
+ "version": "2.4.6",
+ "samsung": "2.4.6",
  "modules": [
   "bsdevice.js",
   "bsreport.js",
@@ -19,9 +19,9 @@
   "bstv.js"
  ],
  "notes": {
-  "title": "как в Lampa для Samsung 2.4.5",
+  "title": "как в Lampa для Samsung 2.4.6",
   "items": [
-   "Функции Lampa для Samsung 2.4.5."
+   "Функции Lampa для Samsung 2.4.6."
   ]
  }
 }
