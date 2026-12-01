@@ -295,6 +295,8 @@ async function samsungChecks() {
     }
     t('все пункты модулей ' + ver + ' разложены по разделам' + (lost.length ? ' (вне раскладки: ' + lost.join(', ') + ')' : ''), lost.length === 0);
     t('битый loader.js — встроенная раскладка', T.parseLoader('var BS_SECTIONS = [;') === null && T.parseLoader('') === null);
+    const parsed = T.parseLoader(loader);
+    t('порядок модулей берётся из шагов loader.js (вид function () { BSxx.start(); })', !!parsed && parsed.modules.length >= 10 && parsed.modules[0] === 'BSSkaz' && parsed.modules.indexOf('BSTv') > 0 && parsed.modules.indexOf('BSHub') < 0);
 }
 
 samsungChecks().catch(e => { fail++; console.log('FAIL сверка: исключение', e && e.stack); }).then(() => {

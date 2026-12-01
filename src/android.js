@@ -375,7 +375,7 @@
      *  Правила «что из Lampa прятать» (BS_SETTINGS_HIDE_IF) содержат функции — их храним текстом. */
     function parseLoader(src) {
         src = String(src || '');
-        var order = [], re = /\btry\s*\{\s*(BS\w+)\.start\(\)/g, m;
+        var order = [], re = /(?:\btry\s*\{|\bfunction\s*\(\s*\)\s*\{)\s*(BS\w+)\.start\(\)/g, m;
         while ((m = re.exec(src))) if (!SAMSUNG_ONLY_MODULES[m[1]] && order.indexOf(m[1]) < 0) order.push(m[1]);
         var p = { sections: value(src, 'BS_SECTIONS'), layout: value(src, 'BS_SETTINGS_LAYOUT'), hidden: value(src, 'BS_SETTINGS_HIDDEN'),
             needs: value(src, 'BS_SETTINGS_NEEDS'), pin: value(src, 'BS_SECTIONS_PIN'), hideIf: literal(src, 'BS_SETTINGS_HIDE_IF'), modules: order };
