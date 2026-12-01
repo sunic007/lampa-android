@@ -71,6 +71,7 @@ The same features as <a href="https://github.com/sunic007/lampa-samsung">Lampa f
 - <b>While watching</b>: skip intro and credits, «Next episode» countdown, «Are you still watching?», sleep timer, remembered audio track.
 - <b>Sources</b>: automatic source choice, checking sources in advance, Skaz server choice, other online sources to pick from.
 - <b>Interface</b>: one «Смотреть» (Watch) button on the card, «Турецкие сериалы» (Turkish series) and «Мультики» (Cartoons) in the menu, «Новые серии» (New episodes) on start.
+- <b>TV channels</b>: «Телеканалы» in the menu — free channel lists, your own playlists and the TV guide.
 
 When a new Lampa for Samsung release comes out, the same features and the same settings appear here on the next start, by themselves.
 
@@ -117,7 +118,7 @@ When a new Lampa for Samsung release comes out, the same features and the same s
 
 <div align="justify">
 
-The plugin adds no ads or analytics, and the developer receives none of your data. The Telegram bot runs in Lampa on your device: its token, the people you approved and your lists are stored only there. Phone pairing goes through ntfy.sh, encrypted. Movie data comes from TMDB. AI search sends a description or a screenshot only to the AI service whose key you added. Third-party online sources you enable in Lampa run inside the app — enable only the ones you trust.
+The plugin adds no ads, and the developer receives none of your personal data. The only statistic is an anonymous counter for sunic.stream (how many people watch now and this month): while Lampa is open, every 10 minutes it sends a random device number created on the device and the device type (Samsung, TV, Android, browser) — the counter itself stores no IP address, name or what you watch (only an anonymous fingerprint used for counting), and records older than 30 days are deleted. As on any website, the hosting's web server log may keep the request's IP address for a while; we don't use it for statistics. The Telegram bot runs in Lampa on your device: its token, the people you approved and your lists are stored only there. Phone pairing goes through ntfy.sh, encrypted. Movie data comes from TMDB. AI search sends a description or a screenshot only to the AI service whose key you added. Third-party online sources you enable in Lampa run inside the app — enable only the ones you trust.
 
 </div>
 

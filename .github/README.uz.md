@@ -71,6 +71,7 @@ Sunic Apps bilan o'sha Lampa istalgan platformada ishlaydi — <a href="https://
 - <b>Ko'rish paytida</b>: kirish va titrlarni o'tkazib yuborish, «Keyingi qism» sanog'i, «Hali ko'ryapsizmi?», uyqu taymeri, audio yo'lakni eslab qolish.
 - <b>Manbalar</b>: manbani avtomatik tanlash, oldindan tekshirish, Skaz serverlarini tanlash, tanlash uchun boshqa onlayn manbalar.
 - <b>Interfeys</b>: kartochkada bitta «Смотреть» tugmasi, menyuda «Турецкие сериалы» (Turk seriallari) va «Мультики» (Multfilmlar), ishga tushganda «Новые серии» (Yangi qismlar).
+- <b>Telekanallar</b>: menyudagi «Телеканалы» bandi — bepul kanal ro'yxatlari, o'z pleylistlaringiz va teledastur.
 
 Samsung uchun Lampa'ning yangi versiyasi chiqsa — keyingi ishga tushirishda xuddi shu imkoniyatlar va sozlamalar bu yerda ham o'zi paydo bo'ladi.
 
@@ -117,7 +118,7 @@ Samsung uchun Lampa'ning yangi versiyasi chiqsa — keyingi ishga tushirishda xu
 
 <div align="justify">
 
-Plagin reklama va analitika qo'shmaydi, dasturchi sizning ma'lumotlaringizni olmaydi. Telegram-bot qurilmangizdagi Lampa'da ishlaydi: uning tokeni, siz ruxsat bergan odamlar va ro'yxatlaringiz faqat o'sha yerda saqlanadi. Telefonni ulash ntfy.sh xizmati orqali shifrlangan holda o'tadi. Filmlar haqidagi ma'lumotlar — TMDB'dan. AI-qidiruv tavsif yoki skrinshotni faqat siz kalitini qo'shgan AI xizmatiga yuboradi. Lampa'da yoqadigan uchinchi tomon onlayn manbalari ilova ichida ishlaydi — faqat ishonganlaringizni yoqing.
+Plagin reklama qo'shmaydi, dasturchi sizning shaxsiy ma'lumotlaringizni olmaydi. Yagona statistika — sunic.stream uchun anonim hisoblagich («hozir ko'ryapti» va «bir oyda»): Lampa ochiq ekan, u har 10 daqiqada qurilmaning o'zida yaratilgan tasodifiy raqamni va qurilma turini (Samsung, televizor, Android, brauzer) yuboradi — hisoblagichning o'zi IP-manzil, ism va nima ko'rayotganingizni saqlamaydi (faqat sanash uchun anonim «iz»), 30 kundan eski yozuvlar o'chiriladi. Har qanday saytdagidek, xosting veb-serverining jurnali so'rov IP-manzilini bir muddat saqlashi mumkin; biz uni statistika uchun ishlatmaymiz. Telegram-bot qurilmangizdagi Lampa'da ishlaydi: uning tokeni, siz ruxsat bergan odamlar va ro'yxatlaringiz faqat o'sha yerda saqlanadi. Telefonni ulash ntfy.sh xizmati orqali shifrlangan holda o'tadi. Filmlar haqidagi ma'lumotlar — TMDB'dan. AI-qidiruv tavsif yoki skrinshotni faqat siz kalitini qo'shgan AI xizmatiga yuboradi. Lampa'da yoqadigan uchinchi tomon onlayn manbalari ilova ichida ishlaydi — faqat ishonganlaringizni yoqing.
 
 </div>
 
