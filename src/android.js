@@ -75,7 +75,7 @@
             '#Бот', 'bs_tg_on', 'bs_tg_shots', 'bs_search_qr', 'bs_tg_check',
             '#Люди и доступ', 'bs_tg_approve', 'bs_tg_guest_play', 'bs_tg_invite_reset']],
         ['bs_online', ['#Источники', 'bs_auto_source', 'bs_race', 'bs_torrents', 'bs_srv_title', 'bs_srv_now', 'bs_srv_auto', 'bs_srv_pick',
-            '#Источники на выбор', 'bs_src_main', 'bs_src_z01', 'bs_src_online_mod', 'bs_src_vod_llpp', 'bs_src_lordfilm', 'bs_src_showy', 'bs_src_modss']]
+            '#Источники на выбор', 'bs_src_main', 'bs_src_z01', 'bs_src_online_mod', 'bs_src_vod_llpp', 'bs_src_turkru', 'bs_src_lordfilm', 'bs_src_showy', 'bs_src_modss', 'bs_src_lampac_akter', 'bs_src_lampac_maxvol', 'bs_src_lampac_mitsu', 'bs_src_lampac_g26', 'bs_src_lampac_3set', 'bs_src_lampac_ip']]
     ];
     // как на ТВ (служебное и отладка) + только для Samsung: AVPlay, реклама (решает приложение)
     var HIDDEN = ['bs_feat_title', 'bs_cont_title', 'bs_keys_info', 'bs_fast_start', 'bs_diag', 'bs_src_badge', 'bs_sleep', 'bs_srv_now',
@@ -337,7 +337,7 @@
     /* ---------- запуск модулей ---------- */
 
     // Порядок — как в loader.js пакета; BSHub и BSVolume — только для Samsung, сюда не грузятся
-    var MODULES = ['BSSkaz', 'BSGuard', 'BSFeatures', 'BSPlayer', 'BSRch', 'BSFix', 'BSSources', 'BSMenu', 'BSContinue', 'BSStream', 'BSStyle', 'BSChrono', 'BSTurk', 'BSWatch', 'BSTelegram', 'BSTv', 'BSLook'];
+    var MODULES = ['BSSkaz', 'BSGuard', 'BSFeatures', 'BSPlayer', 'BSRch', 'BSFix', 'BSSources', 'BSMenu', 'BSContinue', 'BSStream', 'BSStyle', 'BSChrono', 'BSTurk', 'BSTurkRu', 'BSWatch', 'BSTelegram', 'BSTv', 'BSLook'];
     var SAMSUNG_ONLY_MODULES = { BSHub: 1, BSVolume: 1 };
 
     /* ---------- раскладка из loader.js той же версии Lampa для Samsung ----------
