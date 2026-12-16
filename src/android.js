@@ -338,7 +338,7 @@
 
     // Порядок — как в loader.js пакета; BSHub и BSVolume — только для Samsung, сюда не грузятся
     var MODULES = ['BSSkaz', 'BSGuard', 'BSFeatures', 'BSPlayer', 'BSRch', 'BSFix', 'BSSources', 'BSMenu', 'BSContinue', 'BSStream', 'BSStyle', 'BSChrono', 'BSTurk', 'BSTurkRu', 'BSWatch', 'BSTelegram', 'BSTv', 'BSSeason', 'BSLook'];
-    var SAMSUNG_ONLY_MODULES = { BSHub: 1, BSVolume: 1 };
+    var SAMSUNG_ONLY_MODULES = { BSHub: 1, BSVolume: 1, BSCandidates: 1 };   // BSCandidates — «Дополнительные плагины», только на Samsung
 
     /* ---------- раскладка из loader.js той же версии Lampa для Samsung ----------
      * Выше — встроенная копия на случай, когда loader.js не пришёл. Обычно раздел, порядок пунктов, скрытые пункты,

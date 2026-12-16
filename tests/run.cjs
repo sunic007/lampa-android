@@ -258,7 +258,7 @@ async function samsungChecks() {
     const lay = vm.runInNewContext('(' + /var BS_SETTINGS_LAYOUT = (\[[\s\S]*?\n\]);/.exec(loader)[1] + ')');
     const hid = vm.runInNewContext('(' + /var BS_SETTINGS_HIDDEN = (\[[^\n]*\]);/.exec(loader)[1] + ')');
     const order = /BSSkaz\.start\(\)[\s\S]*?bsFlushSettings/.exec(loader)[0].match(/(BS[A-Za-z]+)\.start\(\)/g).map(x => x.replace('.start()', ''))
-        .filter(n => n !== 'BSHub' && n !== 'BSVolume');
+        .filter(n => n !== 'BSHub' && n !== 'BSVolume' && n !== 'BSCandidates');   // Samsung-only, как в android.js
     // раскладку плагин берёт из loader.js той же версии: сначала с CDN, потом — из памяти (sa_layout)
     let fetched = 0;
     const A = androidEnv({}, { loader: u => (/lampa-samsung@v2\.1\.1\/src\/loader\.js$/.test(u) ? (fetched++, loader) : null) }), T = A.ctx.SunicAndroid._test, G = T.get();
